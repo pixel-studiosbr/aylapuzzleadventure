@@ -1,0 +1,15 @@
+// INSERIR dentro de match /databases/{database}/documents, sem apagar Lili.
+match /players/{uid}/achievementsV2/ayla-puzzle {
+  function ownAyla() { return request.auth != null && request.auth.uid == uid; }
+  function validAyla(d) {
+    return d.keys().hasOnly(['ayla_puzzle_01', 'ayla_puzzle_02', 'ayla_puzzle_03', 'ayla_puzzle_04', 'ayla_puzzle_05', 'ayla_puzzle_06', 'ayla_puzzle_07', 'ayla_puzzle_08', 'ayla_puzzle_09', 'ayla_puzzle_10', 'ayla_puzzle_11', 'ayla_puzzle_12', 'ayla_puzzle_13', 'ayla_puzzle_14', 'ayla_puzzle_15', 'ayla_puzzle_16', 'ayla_puzzle_17', 'ayla_puzzle_18', 'ayla_puzzle_19', 'ayla_puzzle_20', 'ayla_puzzle_21', 'ayla_puzzle_22', 'ayla_puzzle_23', 'ayla_puzzle_24', 'ayla_puzzle_25', 'ayla_puzzle_26', 'ayla_puzzle_27', 'ayla_puzzle_28', 'ayla_puzzle_29', 'ayla_puzzle_30', 'ayla_puzzle_31', 'ayla_puzzle_32', 'ayla_puzzle_33', 'ayla_puzzle_34', 'ayla_puzzle_35', 'ayla_puzzle_36', 'ayla_puzzle_37', 'ayla_puzzle_38', 'ayla_puzzle_39', 'ayla_puzzle_40', 'ayla_puzzle_41', 'ayla_puzzle_42', 'ayla_puzzle_43', 'ayla_puzzle_44', 'ayla_puzzle_45', 'ayla_puzzle_46', 'ayla_puzzle_47', 'ayla_puzzle_48', 'ayla_puzzle_49', 'ayla_puzzle_50'])
+      && d.values().hasOnly([true])
+      && (('ayla_puzzle_50' in d) == d.keys().hasAll(['ayla_puzzle_01', 'ayla_puzzle_02', 'ayla_puzzle_03', 'ayla_puzzle_04', 'ayla_puzzle_05', 'ayla_puzzle_06', 'ayla_puzzle_07', 'ayla_puzzle_08', 'ayla_puzzle_09', 'ayla_puzzle_10', 'ayla_puzzle_11', 'ayla_puzzle_12', 'ayla_puzzle_13', 'ayla_puzzle_14', 'ayla_puzzle_15', 'ayla_puzzle_16', 'ayla_puzzle_17', 'ayla_puzzle_18', 'ayla_puzzle_19', 'ayla_puzzle_20', 'ayla_puzzle_21', 'ayla_puzzle_22', 'ayla_puzzle_23', 'ayla_puzzle_24', 'ayla_puzzle_25', 'ayla_puzzle_26', 'ayla_puzzle_27', 'ayla_puzzle_28', 'ayla_puzzle_29', 'ayla_puzzle_30', 'ayla_puzzle_31', 'ayla_puzzle_32', 'ayla_puzzle_33', 'ayla_puzzle_34', 'ayla_puzzle_35', 'ayla_puzzle_36', 'ayla_puzzle_37', 'ayla_puzzle_38', 'ayla_puzzle_39', 'ayla_puzzle_40', 'ayla_puzzle_41', 'ayla_puzzle_42', 'ayla_puzzle_43', 'ayla_puzzle_44', 'ayla_puzzle_45', 'ayla_puzzle_46', 'ayla_puzzle_47', 'ayla_puzzle_48', 'ayla_puzzle_49']));
+  }
+  function activeAyla() { return ownAyla() && request.auth.token.email_verified == true
+    && exists(/databases/$(database)/documents/players/$(uid)); }
+  allow get: if ownAyla() || (request.auth != null && get(/databases/$(database)/documents/players/$(uid)).data.visible == true);
+  allow create: if activeAyla() && validAyla(request.resource.data);
+  allow update: if activeAyla() && validAyla(request.resource.data) && request.resource.data.keys().hasAll(resource.data.keys());
+  allow delete: if ownAyla();
+}

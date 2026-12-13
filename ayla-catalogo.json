@@ -1,0 +1,456 @@
+{
+  "gameId": "ayla-puzzle",
+  "name": "Ayla’s Puzzle Adventure",
+  "achievements": [
+    {
+      "id": "ayla_puzzle_01",
+      "rank": "bronze",
+      "name": "Primeiro encaixe",
+      "description": "Encaixe 1 peças no total.",
+      "rarity": "common",
+      "metric": "pieces",
+      "target": 1
+    },
+    {
+      "id": "ayla_puzzle_02",
+      "rank": "bronze",
+      "name": "Mãos rápidas",
+      "description": "Encaixe 25 peças no total.",
+      "rarity": "common",
+      "metric": "pieces",
+      "target": 25
+    },
+    {
+      "id": "ayla_puzzle_03",
+      "rank": "bronze",
+      "name": "Construtora",
+      "description": "Encaixe 100 peças no total.",
+      "rarity": "common",
+      "metric": "pieces",
+      "target": 100
+    },
+    {
+      "id": "ayla_puzzle_04",
+      "rank": "bronze",
+      "name": "Ritmo de aventura",
+      "description": "Encaixe 250 peças no total.",
+      "rarity": "common",
+      "metric": "pieces",
+      "target": 250
+    },
+    {
+      "id": "ayla_puzzle_05",
+      "rank": "bronze",
+      "name": "Brilho inicial",
+      "description": "Elimine 5 cristais no total.",
+      "rarity": "common",
+      "metric": "cleared",
+      "target": 5
+    },
+    {
+      "id": "ayla_puzzle_06",
+      "rank": "bronze",
+      "name": "Cristais ao vento",
+      "description": "Elimine 50 cristais no total.",
+      "rarity": "common",
+      "metric": "cleared",
+      "target": 50
+    },
+    {
+      "id": "ayla_puzzle_07",
+      "rank": "bronze",
+      "name": "Colecionadora de luz",
+      "description": "Elimine 150 cristais no total.",
+      "rarity": "common",
+      "metric": "cleared",
+      "target": 150
+    },
+    {
+      "id": "ayla_puzzle_08",
+      "rank": "bronze",
+      "name": "Chuva de cristais",
+      "description": "Elimine 500 cristais no total.",
+      "rarity": "common",
+      "metric": "cleared",
+      "target": 500
+    },
+    {
+      "id": "ayla_puzzle_09",
+      "rank": "bronze",
+      "name": "Linha perfeita",
+      "description": "Complete 1 linhas no total.",
+      "rarity": "uncommon",
+      "metric": "rows",
+      "target": 1
+    },
+    {
+      "id": "ayla_puzzle_10",
+      "rank": "bronze",
+      "name": "Horizonte colorido",
+      "description": "Complete 5 linhas no total.",
+      "rarity": "uncommon",
+      "metric": "rows",
+      "target": 5
+    },
+    {
+      "id": "ayla_puzzle_11",
+      "rank": "bronze",
+      "name": "Fileiras de luz",
+      "description": "Complete 20 linhas no total.",
+      "rarity": "uncommon",
+      "metric": "rows",
+      "target": 20
+    },
+    {
+      "id": "ayla_puzzle_12",
+      "rank": "bronze",
+      "name": "Primeira luz",
+      "description": "Resgate 1 vaga-lumes no total.",
+      "rarity": "common",
+      "metric": "rescues",
+      "target": 1
+    },
+    {
+      "id": "ayla_puzzle_13",
+      "rank": "bronze",
+      "name": "Amiga dos vaga-lumes",
+      "description": "Resgate 5 vaga-lumes no total.",
+      "rarity": "common",
+      "metric": "rescues",
+      "target": 5
+    },
+    {
+      "id": "ayla_puzzle_14",
+      "rank": "bronze",
+      "name": "Guardiã do jardim",
+      "description": "Resgate 20 vaga-lumes no total.",
+      "rarity": "common",
+      "metric": "rescues",
+      "target": 20
+    },
+    {
+      "id": "ayla_puzzle_15",
+      "rank": "bronze",
+      "name": "Brisa suave",
+      "description": "Use o vento com sucesso 1 vezes.",
+      "rarity": "uncommon",
+      "metric": "winds",
+      "target": 1
+    },
+    {
+      "id": "ayla_puzzle_16",
+      "rank": "bronze",
+      "name": "Dona do vento",
+      "description": "Use o vento com sucesso 5 vezes.",
+      "rarity": "uncommon",
+      "metric": "winds",
+      "target": 5
+    },
+    {
+      "id": "ayla_puzzle_17",
+      "rank": "bronze",
+      "name": "Sopro mágico",
+      "description": "Use o vento com sucesso 15 vezes.",
+      "rarity": "uncommon",
+      "metric": "winds",
+      "target": 15
+    },
+    {
+      "id": "ayla_puzzle_18",
+      "rank": "bronze",
+      "name": "Rodopio",
+      "description": "Gire peças com sucesso 10 vezes.",
+      "rarity": "common",
+      "metric": "turns",
+      "target": 10
+    },
+    {
+      "id": "ayla_puzzle_19",
+      "rank": "bronze",
+      "name": "Dança dos cristais",
+      "description": "Gire peças com sucesso 100 vezes.",
+      "rarity": "common",
+      "metric": "turns",
+      "target": 100
+    },
+    {
+      "id": "ayla_puzzle_20",
+      "rank": "bronze",
+      "name": "Queda veloz",
+      "description": "Use a queda instantânea 10 vezes.",
+      "rarity": "uncommon",
+      "metric": "drops",
+      "target": 10
+    },
+    {
+      "id": "ayla_puzzle_21",
+      "rank": "bronze",
+      "name": "Mira certeira",
+      "description": "Use a queda instantânea 50 vezes.",
+      "rarity": "uncommon",
+      "metric": "drops",
+      "target": 50
+    },
+    {
+      "id": "ayla_puzzle_22",
+      "rank": "bronze",
+      "name": "Pontos de partida",
+      "description": "Faça 1000 pontos em uma partida.",
+      "rarity": "uncommon",
+      "metric": "bestScore",
+      "target": 1000
+    },
+    {
+      "id": "ayla_puzzle_23",
+      "rank": "bronze",
+      "name": "Ayla em ação",
+      "description": "Faça 5000 pontos em uma partida.",
+      "rarity": "uncommon",
+      "metric": "bestScore",
+      "target": 5000
+    },
+    {
+      "id": "ayla_puzzle_24",
+      "rank": "bronze",
+      "name": "Efeito dominó",
+      "description": "Alcance uma reação em cadeia de 2 etapas.",
+      "rarity": "uncommon",
+      "metric": "bestChain",
+      "target": 2
+    },
+    {
+      "id": "ayla_puzzle_25",
+      "rank": "silver",
+      "name": "Estrela crescente",
+      "description": "Faça 10000 pontos em uma partida.",
+      "rarity": "rare",
+      "metric": "bestScore",
+      "target": 10000
+    },
+    {
+      "id": "ayla_puzzle_26",
+      "rank": "silver",
+      "name": "Chuva de estrelas",
+      "description": "Faça 25000 pontos em uma partida.",
+      "rarity": "rare",
+      "metric": "bestScore",
+      "target": 25000
+    },
+    {
+      "id": "ayla_puzzle_27",
+      "rank": "silver",
+      "name": "Mestre dos pontos",
+      "description": "Faça 50000 pontos em uma partida.",
+      "rarity": "rare",
+      "metric": "bestScore",
+      "target": 50000
+    },
+    {
+      "id": "ayla_puzzle_28",
+      "rank": "silver",
+      "name": "Tempestade de joias",
+      "description": "Elimine 1500 cristais no total.",
+      "rarity": "rare",
+      "metric": "cleared",
+      "target": 1500
+    },
+    {
+      "id": "ayla_puzzle_29",
+      "rank": "silver",
+      "name": "Cristais sem fim",
+      "description": "Elimine 5000 cristais no total.",
+      "rarity": "rare",
+      "metric": "cleared",
+      "target": 5000
+    },
+    {
+      "id": "ayla_puzzle_30",
+      "rank": "silver",
+      "name": "Luzes do reino",
+      "description": "Resgate 60 vaga-lumes no total.",
+      "rarity": "rare",
+      "metric": "rescues",
+      "target": 60
+    },
+    {
+      "id": "ayla_puzzle_31",
+      "rank": "silver",
+      "name": "Enxame encantado",
+      "description": "Resgate 120 vaga-lumes no total.",
+      "rarity": "rare",
+      "metric": "rescues",
+      "target": 120
+    },
+    {
+      "id": "ayla_puzzle_32",
+      "rank": "silver",
+      "name": "Céu iluminado",
+      "description": "Resgate 250 vaga-lumes no total.",
+      "rarity": "rare",
+      "metric": "rescues",
+      "target": 250
+    },
+    {
+      "id": "ayla_puzzle_33",
+      "rank": "silver",
+      "name": "Além das nuvens",
+      "description": "Alcance o nível 5 em uma partida.",
+      "rarity": "rare",
+      "metric": "bestLevel",
+      "target": 5
+    },
+    {
+      "id": "ayla_puzzle_34",
+      "rank": "silver",
+      "name": "Viajante do infinito",
+      "description": "Alcance o nível 10 em uma partida.",
+      "rarity": "rare",
+      "metric": "bestLevel",
+      "target": 10
+    },
+    {
+      "id": "ayla_puzzle_35",
+      "rank": "silver",
+      "name": "Escalada celeste",
+      "description": "Alcance o nível 20 em uma partida.",
+      "rarity": "rare",
+      "metric": "bestLevel",
+      "target": 20
+    },
+    {
+      "id": "ayla_puzzle_36",
+      "rank": "silver",
+      "name": "Combo brilhante",
+      "description": "Alcance uma reação em cadeia de 3 etapas.",
+      "rarity": "very_rare",
+      "metric": "bestChain",
+      "target": 3
+    },
+    {
+      "id": "ayla_puzzle_37",
+      "rank": "silver",
+      "name": "Cascata mágica",
+      "description": "Alcance uma reação em cadeia de 4 etapas.",
+      "rarity": "very_rare",
+      "metric": "bestChain",
+      "target": 4
+    },
+    {
+      "id": "ayla_puzzle_38",
+      "rank": "silver",
+      "name": "Volta ao mundo",
+      "description": "Complete 5 ciclos de 12 resgates no total.",
+      "rarity": "rare",
+      "metric": "cycles",
+      "target": 5
+    },
+    {
+      "id": "ayla_puzzle_39",
+      "rank": "silver",
+      "name": "Exploradora incansável",
+      "description": "Complete 15 ciclos de 12 resgates no total.",
+      "rarity": "rare",
+      "metric": "cycles",
+      "target": 15
+    },
+    {
+      "id": "ayla_puzzle_40",
+      "rank": "silver",
+      "name": "Ventania lendária",
+      "description": "Use o vento com sucesso 50 vezes.",
+      "rarity": "rare",
+      "metric": "winds",
+      "target": 50
+    },
+    {
+      "id": "ayla_puzzle_41",
+      "rank": "silver",
+      "name": "Arquiteta das linhas",
+      "description": "Complete 100 linhas no total.",
+      "rarity": "very_rare",
+      "metric": "rows",
+      "target": 100
+    },
+    {
+      "id": "ayla_puzzle_42",
+      "rank": "gold",
+      "name": "Constelação de pontos",
+      "description": "Faça 100000 pontos em uma partida.",
+      "rarity": "ultra_rare",
+      "metric": "bestScore",
+      "target": 100000
+    },
+    {
+      "id": "ayla_puzzle_43",
+      "rank": "gold",
+      "name": "Pontuação impossível",
+      "description": "Faça 250000 pontos em uma partida.",
+      "rarity": "ultra_rare",
+      "metric": "bestScore",
+      "target": 250000
+    },
+    {
+      "id": "ayla_puzzle_44",
+      "rank": "gold",
+      "name": "Salvadora das estrelas",
+      "description": "Resgate 1000 vaga-lumes no total.",
+      "rarity": "ultra_rare",
+      "metric": "rescues",
+      "target": 1000
+    },
+    {
+      "id": "ayla_puzzle_45",
+      "rank": "gold",
+      "name": "Rainha dos cristais",
+      "description": "Elimine 20000 cristais no total.",
+      "rarity": "ultra_rare",
+      "metric": "cleared",
+      "target": 20000
+    },
+    {
+      "id": "ayla_puzzle_46",
+      "rank": "gold",
+      "name": "Além do horizonte",
+      "description": "Alcance o nível 40 em uma partida.",
+      "rarity": "ultra_rare",
+      "metric": "bestLevel",
+      "target": 40
+    },
+    {
+      "id": "ayla_puzzle_47",
+      "rank": "gold",
+      "name": "Eternas aventuras",
+      "description": "Complete 50 ciclos de 12 resgates no total.",
+      "rarity": "ultra_rare",
+      "metric": "cycles",
+      "target": 50
+    },
+    {
+      "id": "ayla_puzzle_48",
+      "rank": "gold",
+      "name": "Mil e uma peças",
+      "description": "Encaixe 1000 peças no total.",
+      "rarity": "very_rare",
+      "metric": "pieces",
+      "target": 1000
+    },
+    {
+      "id": "ayla_puzzle_49",
+      "rank": "gold",
+      "name": "Sinfonia de cristais",
+      "description": "Alcance uma reação em cadeia de 5 etapas.",
+      "rarity": "ultra_rare",
+      "metric": "bestChain",
+      "target": 5
+    },
+    {
+      "id": "ayla_puzzle_50",
+      "rank": "pixel",
+      "name": "Estrela do infinito",
+      "description": "Conquiste as outras 49 medalhas.",
+      "rarity": "legendary",
+      "metric": "complete",
+      "target": 49
+    }
+  ]
+}
