@@ -1,6 +1,6 @@
 // Cache isolado por caminho do PWA; não interfere nos outros jogos Pixel.
 const PREFIX='pixel-ayla-puzzle:'+self.registration.scope+':';
-const CACHE=PREFIX+'v1';
+const CACHE=PREFIX+'v2-release';
 const ROOT=new URL('./',self.registration.scope);
 const ASSETS=["./index.html", "./manifest.webmanifest", "./pixel-sdk.js", "./ayla-menu-sprite.png", "./menuWide.webp", "./menuTall.webp", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/maskable-512.png", "./icons/apple-touch-icon.png"].map(p=>new URL(p,ROOT).href);
 const INDEX=new URL('index.html',ROOT).href;
